@@ -1,0 +1,5 @@
+file=open("document.text","w")
+# file.write("hi pradeep \n hello man\n looking good")
+# file.close()
+# file=open("document.text","r")
+# print(file.readlines())
